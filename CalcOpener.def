@@ -1,0 +1,3 @@
+LIBRARY "CalcOpener"
+EXPORTS
+    OpenCalculator
